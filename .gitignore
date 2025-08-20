@@ -34,3 +34,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+lib/firebase/config.js
+.next/
+.firebase/
+node_modules/
+.env
+secret_config
